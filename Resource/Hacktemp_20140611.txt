@@ -1,0 +1,4 @@
+UserID = 0000175, UserName = Hido [STA:40, INT:18, DEX:18, STR:2213] stats  stat points, login returned
+UserID = 0000175, UserName = Hido [STA:40, INT:18, DEX:18, STR:2213] stats  stat points, login returned
+UserID = 0000175, UserName = Hido [STA:40, INT:18, DEX:18, STR:2213] stats  stat points, login returned
+UserID = 0000175, UserName = Hido [STA:40, INT:18, DEX:18, STR:2213] stats  stat points, login returned

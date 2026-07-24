@@ -1,0 +1,4 @@
+2014/ 6/23   20:10:38   Could not reset the Direct3D device.
+
+This sample will now exit.
+

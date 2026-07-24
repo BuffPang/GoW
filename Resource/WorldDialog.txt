@@ -1,0 +1,1490 @@
+#auto
+#init
+#addKey
+#yesQuest
+#noQuest
+#questBegin
+#questBeginYes
+#questBeginNo
+#questEndComplete
+Presentation
+Bye Bye
+Cargo
+New Information
+End
+Flight control
+Flight fight
+IDCARD
+Dekanes
+Teleport
+Fight Monster
+Just surprised
+I want to do, what I want
+Yes_Entrace
+No_Entrace
+Key_Original
+Achaben
+Place
+What are you working on?
+Are you the daughter of a magician?
+Who are you?
+Intuition
+Someone told me
+YES
+NO
+Here, please
+I have nothing there
+Explanation of the place
+Set of the Status Points
+Dekanes Mine
+Cell
+Flight Tutorial
+Flight fight information
+buy
+dead
+Welcome in Kaekoon! Dear Human... Could you help me?
+Packet of the Father
+Grrrh.  just strange. How did a Human like you managed to find us?
+Thank you, that you have rescued my father. Oh yes, what brings you tu us?
+Please, rescue my father. They catch him in the east of the city.
+Grrrh. I don't know how you could find this place, but you are not the person, after I search. Go now. This place is dangerous for someone like you.
+Grrrh. I'm Drian - the son from Nevil, the Patriarch of Keakoon. The people look down on us.. but in reality it is you people, who is low.
+Grrrh.  This place is too dangerous for someone like you. Go home.
+Here is the package, which my father leaved. Hrrmph.
+Sigh.. that could take a while.
+What for.. a human? Here? You are either courageous or just crazy.
+Pha! A human... Your race is not welcome here. You should better go.
+Hmph! I must not to present me for a human like you.
+Go home. Humas are not welcome.
+....
+..........
+Grrrr. I haven't seen for years any Human. I am Nevil - honorable headman of the Keakoon.
+Grrrr. A Human? I haven't seen since ages anyone. Grrrr.... See You.
+If you ever please, come here, if you need magic goods.
+Nice to meet you. Did you come, to explore the magnetic fields, which surround the island?
+My name is Ciel and I explore the different phenomena in this area.
+Farewell.
+Come to me, if you want to do buses.
+Are you here to do buses?
+Your.. your aura shines so high. May they never lose their shine.
+I am a shepherd, who helps sinners to find back the path of righteousness. Come to me, if you want granted an absolution.
+You can leave through the Warp Zone on the great of the mountain Kebaras. To use the Warp Zone, you need a key. You can receive this key by sinful monsters.
+Good luck and care, that you don't break the law anymore.
+You can't simple survive here without a shield.
+Huh? Do you want something from me?
+My name is Rocbin and I come from a multiplicity of reasons, but I don't want currently discuss with you.
+Be careful....
+Do you want to arm? Sure, I will help you!
+You look like the rest of the criminals. What leads you to me?
+I am Shun - the righteous arms dealer next. I don't care who you are or whay you are here. A customer is a customer. Come here and buy what ever you want.
+Ok. I hope we will drink someday together.
+I sell aid to tired adventurer.
+Do have to say me something?
+My name is Yuna. I hope, you find my food and medicine inexpensive....
+Welcome in the store of Achaben! *cough*
+Can I help you?
+I am happy, to have a customer. *cough* If you need something, I have it. *cough*
+My name is Achaben and I operate a store in Darkon.
+Be careful! Please come back, if you visit Darkon!
+#b#cff0001ffflight manuals#nc#nb you find it here, at the Station of Almani!
+What you want to do?
+Flying is an ancient dream of the humanity.. I would fly through the sky, too if my family wouldn't be so poor..
+My name is Almani and I operate the Station in Darkon.
+1. You have to buy a broom or a board at the Station, to fly. \n 2. Draw or click two times on your broom or your board in your inventory.
+3. Press the space bar, to fly.
+4. You can change the direction, by holding the right mouse button and moving the mouse. \n You can move during flying with W, S, A, D ,too.
+5. Here a tip: If you click the right mouse two times, you can control with the mouse, without holding the button. Press the right mouse button again, to deactivate.
+6. Everyone can fly, it doesn't matter which class he blongs to.
+I hope, you have learned something of my flight explanation. Now, you are asked to yourself. A lo of fun when flying.
+1. You can see a border at flying monsters, if you near them in flight.
+2. You can target them with the TAB-button or with the left mouse button.
+3. You can attack an target monster, when you click the left mouse button or with the insert button.
+4. To follow the target automatically, click the Z-Button.
+5. The drops of defeated monsters land automatically in your inventory.
+6. In air fight just work melee attacks.
+I hope you have fun at flying and fighting.
+Bye Bye. Come back if you have any questions.
+No one can have longing after this place, as long as I'm here!!
+
+Here it's dangerous, go back! But you can be unconcerned, as long me, Amdolka, be here.
+My name is Amadolka Liviehindekinas and I'm the head of the protection operation of this great Erons factory.
+Don't worry and edible the adventure. I will watch slide...
+*sob* I'm such a coward.
+Don't speak with me, or.. I will curse you.
+Why do you want to know the names of the others, who were formerly exempt from the curses?
+Yes. It's just for your best.
+ID Card
+Hello! Hello! How are you?
+Huh? Do you have a question to me? There is no much, what I can tell you.
+Why do you inquire about my state? I thank you.. , but you don't feed to do a dangerous pleasure for me.
+All right... Although I don't know when we will see us again.
+Ah! Do you speak about the ID Card, which brings you to the Trillipy Zone? If you look after this card, you must find at first Andre. I heard, that he spends his most time in a forest with a lot of ancient trees.
+Welcome, welcome. My name is Bolpor and I'm a food distributor.
+So, what you want?
+You don't know, what food means? Food is something, which you use everyday! Are you joking?
+My name is Bolpor Centaurn and I'm the Darkon food distributor. All right?
+Bye Bye!
+You, who want to follow the Knight hero Billein! Are you ready to try the heavy weight and compete the way of the heros?
+They will forget if the world starts to glow, but they will never disappear.
+My name is Boneper and I protect the sake of Billeien, the Knight Hero.
+I hope the courage of Billeien let forever with you..
+You who want to follow the Bill Posters Roentel heroes! Are you ready to honor the spirit of the hero?
+Those who want to follow him and those who respect him are finally destroyed .. Therefore, follow those who are against it.
+My name is Capafe and I will protect the will of Roentel, the Bill Posters heroes.
+I hope the power of Roentel will protect you forever ...
+You can use different metals and minerals found in the mine.
+You're looking for an adventure? Why do not you research it the curse of Darkon?
+Why are you so polite? Nobody has ever respected me, so stop it! Just tell me what you want.
+Go if you want, I do not need your help. Nobody cares about me .. And therefore I take care to anyone ...
+Have you ever heard the name Neverant? He has been around long gone, but there was once a senior mining guild on the continent. I was once a member of the guild ..
+Neverant no longer exists .. It was destroyed by a devastating curse. A shame ..
+Check the area around the mine in Darkon1 around if you want. I need your company does not ...
+Welcome to Chenbings sign shop, where you get the best shields the Nomads!
+What can I do for you?
+We are just traveling salesmen, but we, the Union Khan are known for our high quality throughout Madrigal.
+My name is Khan and I sell Chenbing signs in the village of the damned forest nomads.
+Have fun flying!
+Have you reached your goal? Do you want to move now?
+What do you want?
+Neglect not your coverage or you will not survive. Please remember what I said.
+There is nothing that I tell you must have me. I defend this place.
+I hope you reach what you want!
+Hey! Help me! Let me out!
+Hey, what are you standing there knocking about like this? If you have time, come over to me?
+I? I am the best actor in the group Tantalus. They call me Devoka Coar.
+Hey! Are you going to have easily done without it? Let me out of here! Hey, you idiot!
+Lillip, your wisdom is .. Oh, it's not easy to call all the time the same.
+Whatever happens, do not lose your hope.
+My name is Condram Grits and I am one of the eight priestesses of Lillip, the Elementor heroes. I teach the wisdom of their future successors Lillip.
+I hope you keep him you the wisdom of Lillip. Well, but that's not my thing ..
+Heren, your wish will finally be realized for this world.
+8 lights will oppose evil.
+My name is Corel Anduril and I'm the current champion blade. I was once known as the Blade Dancer.
+Heren to pray for protection.
+Offerep, Psykeeper hero, I am pleased to honor your spirit.
+It will be great .. It will be awesome .. Her last fight will forever be known.
+My name is Cylor Mesmor and I am the champion Psykeeper. I've committed many sins, but I could repent, thanks to a certain person ..
+I hope you can learn the strength of the Psykeeper.
+The ecosystem of Madrigal is very mysterious. Look how beautiful it is!
+The monsters here were once construction equipment in the factory Eron. However, they were like beasts, because they were exposed to the decline in factory Eron.
+I'm Dr. Est. I study the ecosystem of Madrigal, along with my two brothers.
+Be careful, because the monsters are very dangerous.
+Oh Ranger ... The will of Hainan will guide you.
+This is it, do what you need ...
+When they are first in a new place .. They are reborn as a hero.
+I am the champion Ranger and I show the way to the adventurers of the heroes.
+May the spirit of Hainan with you forever.
+Estates, the ring master hero, your blessing will forever remain present in the world.
+If the world falls victim to the chaos, it is there only .. Only .. .. What is it? Oh, yes! There will be a savior who will watch over the world.
+My name is Ellend Eledyo and I'm the ring master champion. Pleasantly.
+Pray for protection of land.
+The big creature is sleeping here, waiting for your challenge.
+What do you want? \n1.[Fight Monsters][]. \n2.[Just Amazed][]. \n3.[I will do what I want][].
+Failure. Do you want try again? \n[Yes][Yes Admission] / [No][No Admission]
+Have you finally found your Utopia? Congratulations!
+You qualify for the challenge. Will you join? \n [Yes] [Yes Admission] / [No] [No Admission]
+Idiot, this place is to have fun. Remember what I said or you'll regret it.
+.................
+It seems that some challengers are already struggling with him. You can not enter now.
+You should definitely be prepared or you will never defeat the creature.
+Do you give to know? Fine ..
+Roentel, please bless all.
+Nothing will change, so do not forget those who have sacrificed themselves to protect all that.
+My name is Fera Jeen Condram Grits and I am one of the eight priestesses of Roentel, the Bill Posters heroes. I teach the future successor to the strength of Roentel, the Bill Posters heroes.
+I hope you will learn the strength of Roentel.
+The harvest is coming.
+Have you ever taken a Beaujolais? It is the best wine in the world! It tastes like sunshine, which have experienced the first ripe grapes.
+I am the winemaker furan. I am responsible for the Madrigal vintners association.
+Alcohol and wine is the blood of God. Remember that.
+#b#cff0000ffHere takes her all for the guild war. Come closer, one buys!#nc#nb
+Please make sure you are wearing anything for the guild war with you.
+I am here to provide materials for the Guild War to sell.
+Let me know if you've got good news ~
+I need to check more closely. Hmm. Is there anyone can help me?
+There are so many secrets in Madrigal, but some should not be discovered. How laughable.
+I'm Hachal Gedvas and was thrown from the Madrigal Historians Association.
+I hope you enjoy your trip.
+You can buy as many magical and miraculous things in my shop.
+Key_Scenario5
+Can I help you? You seem to want to ask me a question. What is it? \n[What are you working on?][] \n [Are you the daughter of a magician?][] \n[Who are you?][]
+We have everything you need. What you are looking for magic items?
+Hello. Welcome to the magic shop of Darkon. Take your time and look around you. I am sure that my shop has everything you need.
+I Haven .. The magician of Darkon. I am originally from Saint Morning, but I moved here because I've fallen in love this place.
+
+In any case .. I am glad that I can see him every day. He was sick for a few days ... And I nursed him every day.
+He is strong in spirit, though his body is weak. I am sure that you will agree with me when you hit him.
+I am telling you this not because I love him .. oh whatever. You'll understand when you hit him.
+Magic products are required here in Darkon very often and so I opened the shop here.
+I radiate just because it's so dark here in Darkon. The name also comes from the word dark *giggles*.
+If you want to travel safely in this country ... Then you need my magic items.
+Goodbye for now, but we definitely see us again soon.
+I operate a small magic shop. There is not really much to say about it.
+Oh? Yes, you're right, but how do you know? \n [intuition ][].. \n [Someone told me about] [].
+I am the owner of the magic shop. My name is Haven. Did I not already told?
+Really? You are very perceptive. Although I am of the opinion that it is obvious ... I still manage the magic shop.
+Someone? Ah .. The triplets have told you! Hm. You should know slowly, when it would be wiser to shut up. Well, it probably was not easy to meet them all.
+If you hit the brothers, then they will have asked you something intended to be delivered to me, right? \n [Yes][].\n [No][].
+Hmm .. My father was good at translating ancient writings. Yes but I rather not want you to show it to me anyway? \n [Here please][].\n [I'm not here][].
+Really? They have sent you to me without that they have asked me for a favor? Mmm .. I think you are concealing something from me. Come back if you want to tell me the truth.
+The last part of the book .. let's see. Al areca .. hm .. This is .. Now I know! Al De Areca Rebuish Eqaudorer ..
+The first part of the ancient message means that trials are not for me ... not even try to know me. But ....
+The second part is ... De La Rebuish PADOR Eshlopeiya Raradoru. It means: "If you really want to know ... come to my Prison Break the seal and it will open.."
+The last part is .. Sorarador Riapedo De Le De Panendisi Ronrondosi Purekerakapo Rasip miaru Warnuaus
+It means "If you see me, after the door opens ... you should forget my appearance. If you do not forget ... I Disappear." That's all I could decipher what I did.
+This language is difficult to understand. I'm very sorry, but that's all I can do for you. You said it would be a code but it is actually an ancient spell.
+Ok. Let me try again. I wonder what will happen. \n Al Areca Rebuish Eqaudoreure De De La Rebuish PADOR Eshlopeiya Raradoru Soraradoru Riapedo De Le De Panendish Ronrondosi Purekerakapo Rasip miaru Ru .. Warnuaus!
+Aha! There was a spell to create a talisman that can break the seal of the prison. Here he is ... The Talisman. It's up to you to defeat the monster.
+Everything is ready. What you need to do now is to find the jail. I recommend you take a lot of guild members when you are excited there. Take care of yourself.
+What is it? A magic book from Mule? Everything about the wall?
+Maybe you have not before showing me the book. You definitely do not trust me. Come back to me if you trust me.
+Aenne, your tears has brought peace to our world.
+You will leave everything at the last moment, but the price of this sacrifice will be worth it.
+My name is Joe and I am a Heedan the 8 priestesses of Aenne, the ring master hero. I bring the blessings of the future successor of Aenne.
+Aenne will bless you forever. Wherever you may be.
+You ... The successor to the Jester Curenen heroes. Are you ready to become a hero?
+Whatever you do from here on, it is to you to decide. But whatever you decide, it's up to you whether I should help you or not.
+Some people they admire. Some criticize it. But they have saved the lives of many people.
+I am the Jester Heingard watchman who guards the spirit of the heroes Curenen Jester.
+May the blessings of Curenen forever with you.
+Gentlemen! Be ambitious! If you truly desire it, then it will come true!
+It is your duty.
+Look at the brand new 17th Archers of discipline.
+I am a proud trainer of Acrobats. I lead Vagrants on their way to Acrobat.
+Goodbye.
+Curenen. You ... Hero. I wish to follow your strong will.
+There's something that you have to do.
+The sky is crying and the earth will tremble when the mighty contest the final battle.
+I honor the heroes Curenen Jester. One of the eight great priests of Alta. I have the task to you the spirit of the Jesters to bring about.
+May the blessings of Curenen forever be with you ..
+Lillip, Elementor hero! Please protect this world with your wisdom.
+8 stars will be together in one place and then they will be united in the end ...
+My name is Horison Keloan that Elementor champion. I am the descendant of Elementor champion.
+I hope you can overcome any difficulty with the wisdom of Elementor.
+Heren, please spread your energy to all the heroes of the world!
+Tears are falling from the sky, when the hero wakes up. The tears will bless him.
+My name is Jeperdy Soce and I am one of eight priests of witches, the hero Blade. I teach the future successors of Heren's will.
+May the grace of witches shine on you ...
+Welcome to Jinittes restaurant! We have the best food in the nomadic area.
+We are just traveling salesmen, but we are the union Khan, known for our quality food in Madrigal.
+My name is Khan and I Jinitte sell food in the village of the damned forest nomads.
+Welcome to Kablloc gun shop! Here are the best weapons of nomads.
+My name is Khan and I Kaballoc sell weapons here in the village of the damned forest nomads.
+Want to follow the path of the Ranger heroes Hainan? Are you willing to subject yourself difficult tests to become a hero?
+New life springs up where the seeds are scattered. The way of life has paved the way .. The path of the hero.
+I am the protector Kailreard rangers guarding the spirit of the Ranger heroes of Hainan.
+May the glory of Hainan with you forever.
+Bill estates, the Knight hero! Your will, you've left behind will be distributed all over the world!
+When 8 flames are extinguished completely, the peace will return to this world.
+My name is Karandur Eope Eope of the family. I am the champion Knight and I have the task to lead you on the path of the hero.
+The sword of estates Bill will protect you.
+I sell shields. Look at you please.
+I sell the most powerful armor that you can not find anywhere else. If you are looking for a suit of armor, then you are exactly correct.
+My name is Krinton. I step into the boots of Lucky, the original owner of the store.
+Come again. But do not expect a discount.
+These are but a lot of flowers today.
+Sorry, but I'm at least 200 years older than you Beac should not judge a person by their looks.
+My name is Laola. I've heard people describe me as a great magician, right? I'm shy.
+Be careful, there are many dangerous things in your path.
+Yo, I'm a lucky adventurer ~ I love everything about Adventure ~
+Hey, you! Do it! Why? There is no reason to make it easy!
+The arrow of God flies in the sky and becomes rain, which the world will turn red.
+We, the high-Dwarpets are different than the normal Dwarpets. I mean, we are first class. What? We will not be as good as the people? Who said that? What fool said that?!
+Bye bye
+Bill estates, our hero, I will follow your mind clear.
+He will smile and the world will smile at him.
+My name is Lee and I am a Lobiet the 8 priestesses of Bill estates, the Knight hero. I bring the will of Bill estates to his future successor.
+Bill estates will always watch over you.
+Oh, I'm so tired .. Do you have a question? Then you should let me, Pang, ask.
+Choose what to do.
+Hello! Here the people had lived before. The place was densely populated.
+My name is Darkon Pang and I am the youngest of the Pang family, which manages the Lodelights.
+Select from the Lodelight where you want to be resuscitated. \n If you want to be resuscitated at a different location, choose a different location.
+See you soon. If you're dead, of course. *Giggles*
+My name is Darkon Pang and I am the youngest in the Pang family, which manages the Lodelights. Actually, we're twins. He he he
+The soul of the hero Jester Curenen will protect you.
+Perhaps they may disappear, but they will be victorious. Then the world will be redeemed.
+I am the Jester champion. It is my duty to guide you on the path of the hero.
+May the blessings of Curenen always be with you ..
+Every adventurer can take part in quests. You must be at least Level 51st The quests were donated by the merchants and citizens.
+Welcome. The local citizens have the following tasks. Select a task from the list if you want to deal with them.
+I'm sorry .. Unfortunately there are no quests currently available. Please come back later.
+My name is Lurif and I am responsible for the administration in quest of Darkon. The duties of the citizens are commissioned and announced here.
+To throw my life into the fire of red lotus blossom, that would be .. spectacular!
+Hmm. Want to ask me something?
+Excuse me .. But this heat is just depressing. I must lie down a little. Come back when it's cooler.
+My name is Shin and I love to refine metals.
+Goodbye. Be careful that you do not zusammenbrichst from the heat.
+Want to ask something in #b#cffff0000city council#nc#nb? Then you should visit Ollie.
+Is there something you can do?
+So, what do you want? I'll give you a simple answer, so you should even think about it. Okay?
+My name is Ollie Hengart. This is the municipality of Darkon.
+Farewell.
+Offerep, please strengthen this world with your mind.
+You will lose everything they love. They are angry. They will rise up.
+My name is hyperplane Endrile and I am one of eight priests of Offerep, the Psykeeper heroes. I bring the spirit of Offerep to his future successor.
+The spirit of Offerep will strengthen you.
+Hey! Hey! I did something good. Look at it!
+So, what will you do for me?
+The world has become dangerous. When I was young, it was not so. Whoops! Therefore, you need one of these shields! Why do not you buy one?
+Actually, I'm an itinerant trader, but now I sell here in the Eron Factory shields. My name is Phacham Dudury and I am glad to meet you.
+Bye! Visit me when you're back in the neighborhood!
+Rise up now ... from the darkness. You're wearing now the brilliant name of - Acrobat!
+You are here. It is your duty.
+Everything is of Acrobat. The Acrobat is everything. Take a moment and think about it, what I said.
+Pyre is my name and I am the champion Acrobat. Good to see you. I'm here to help the Vagrants who wish to become Acrobat.
+Goodbye. never forget what it means to be an Acrobat.
+No one can stop you jump into it. Although you know that it is extremely hot.
+Cell
+What? What do you want?
+I know you .. you've been here before. I think you have the ability to overcome all dangers.
+Talking to me is dangerous enough. What do you want?
+All are equal. Or are you different? All they are always the same ...
+You MUST be crazy if you want to learn something about the mine behind me! If you really want in the mine .. speak to Cell. He is somewhere in Darkon1.
+.....
+Cell Oh! It is really annoying. I wrote this message for him. Please bring him to him.
+You want the best weapon in Madrigal? Then come to me. You will not regret it.
+Come on, take one. What do you want?
+Little man very big! Although I am young, my Blacksmithing is the best on the continent.
+My name is Remin crowd, and I run the gun shop in Darkon.
+Please visit me again!
+Roentel, the seed that you sow in the world is harvested singing.
+Everything has begun and will end up. Every beginning has an end.
+My name is Ride Ropeaedilo and I am the champion Bill Posters.
+I hope the courage of Roentel will reach you.
+You who want to follow the Ringmaster heroes land, do you believe the will of the hero?
+The world is divided into two: the allegiance of heroes and the followers of the followers ...
+My name is Romvoette guard. I will protect you from the land, the ring master hero.
+The tear of land will protect your life ..
+The best armor is here! Welcome to the armor shop of Roocky, the best craftsmen!
+Hey! Can you not make your mind?
+You have a good eye for a good sign! I make only signs of good quality!
+My name is Roocky Forwarder. I run the shield shop in Darkon. I am the best craftsmen in the city!
+See you later. Let's hope alive!
+Oh hero ... Hainan ... I will follow your wishes.
+When night falls and the light disappeared ... appear to be the hero. People will admire them.
+I adore the Ranger hero Hainan .. One of the eight priests of Alta. I have the task of the will of the Rangers pass on to you.
+May the blessings of Hainan forever be with you ..
+You who want to follow the hero Blade Heren, are you ready to follow the hero?
+My pleasure is to begin. Do not forget the pleasure will destroy the world.
+My name is Sencyrit. I protect the will of witches, the hero Blade.
+Heren is forever bless you ..
+You, who are you going to follow the heroes Psykeeper Offerep ehrst you the will of the hero?
+Everything has a beginning. Likewise, everything comes to an end.
+My name is Shyniff. I protect the will of Offerep, the Psykeeper heroes.
+The spirit of Offerep will strengthen your weak mind.
+Everything you want, you can find in the gun shop of Stima!
+What can I do for you?
+The life of an itinerant trader is hard .. So I've settled here. My shop is very small, but it will grow with time.
+My name is Stima Ogonel. I am a traveling salesman and sell my guns here in the Eron Factory. Pleasantly.
+It was nice to meet you. I hope we meet again.
+Are you ready?
+It is your duty.
+I am proud to be one Ausblider of Madrigal!
+I'm here to show the way the Vagrants.
+Attention! Salute! RoC salvation!
+Check out the best Flashing Wings and posters of the traveling trader at Tandy.
+Although we are only itinerant traders, we offer the best products of Madrigal. We are distributors of well known Khan Union. Look at it and marvel.
+The dealer Khan Union was once a huge organization. But as the war heroes of our increasingly influence declined and we were eventually wandering into a nomadic people.
+Currently we deal with some goods in Darkon3, because here are monsters nearby. We may also remain some time longer.
+Please come again. I will always do my best.
+You who want to be a successor of the hero are Elementor Lillip do you believe in the spirit of the heroes?
+You will see disappear as 7 stars and one of them is to soak a red drop, the earth is ..
+My name is Wendie. I protect the will of Lillip, the Elementor heroes.
+Your ignorance is eradicated by the wisdom of Lillip.
+Anyone who wants to become a Mercenary, be welcome! Congratulations that you are looking for a world full of adventure!
+If you want something, then you have to pay first. Just remember that.
+I'm Andy Kimu, the mercenary champion. I am responsible for the examination to Mercenary. I know almost everything, although I've only just started.
+The sword of the Mercenary will protect you.
+Hmm .. Aha! Why do not you ask a Vagrant? Maybe make the cut?
+Merry Christmas! I hope that this time everything works!
+My name is Saint Aramy and I am a Santa Claus, Santa Claus Association. Pleasantly.
+Hey! Merry Christmas!
+Hmm .. It is very difficult Noier the planet in the galaxy Amedos pursue. Maybe I need to use the chaos theory.
+He is awake. The hero will rise again to a place teeming with machines.
+My name is Ata Milleniut. I learn from astronomy Noier, my teacher. Could you analyze this fractal curve?
+Sorry, I'm very busy .. This curve is .. hm ....
+Brothers! What should I do? Hm? Christmas .. Christmas is ... *Cry*
+I hope you have a Merry Christmas.
+My name is Saint Atto and I am a Santa Claus, Santa Claus Association. Pleasantly.
+Merry Wehnacht! Merry Christmas!
+The adventurers are perfect equipment of the Bobo family only in the store of Boboko!
+To whom should I ask that you favor?
+The secret of signmaking? I can not tell you because it's a secret of the Bobo family.
+My name is Bobo Boboku. I run the shop and sign my older brother owns the gun shop near me.
+Only the perfect shield can protect your life! Never forget that!
+The weapons that are sealed with the secret power of the Bobo family were there only in the gun shop of Boboku!
+There you are. Please solve this as soon as possible.
+I am the oldest son of the Bobo family, so it is time for me to marry. To be honest, I love Juria. She is so lovely, do not you think?
+My name is Bobo Boboku. I run the gun shop here in Flaris. Have you ever seen the sign shop of my little brother visited?
+Do not forget that the Bobo family is always there for you!
+Do not worry, there's a way. But is there any easy way?
+Were you a good boy this year? Then I will reward you with a great gift.
+My name is Saint Buruto and I am a Santa Claus, Santa Claus Association. Pleasantly.
+Merry Christmas!
+Mama, I'm hungry.
+I'm here with my dad pulled her. I do not have citizenship, but hopefully soon.
+My name is ChiChi Hori and that's my dad Paul Hori.
+Farewell.
+The new year is here!
+Strange, I can not remember the New Year's song.
+Happy new year!
+The new year is here!
+You will be with Chorus Monaco. I am of Monaco.
+The new year is here!
+Strange, I can not remember the New Year's song.
+The new year is here!
+Strange, I can not remember the New Year's song.
+Really? Maybe you think so, because you're a writer, but because I want to leave no unrest.
+The eight rays of fate will unite in one place. The last day will be here soon.
+My name is Clamb Cobonet. I am the Ringmaster way. I write the life of estates, the ring master hero.
+Whatever people say, they are heroes. Do not you agree?
+For the community! Please enjoy your adventure.
+Everyone will go his way, and yet they are at one end.
+My name is Cuarine Coexar. I am the way Psykeeper. I write the life of Offerep, the Psykeeper heroes.
+A strong mind is the mark of Psykeeper. Remember!
+The same. Exactly the same. You are incredible.
+You will be awake in their sanctuaries and true heroes.
+My name is Cuzrill Rembright. I am the way Elementor. I write the life of Lillip, the Elementor heroes.
+Only those who are imbued with the wisdom to honor the will of Lillip. May you be filled with wisdom.
+Welcome to the Flying-Station. Here you get information about the main Fly.
+Please help me, where ever you can. Please?
+Our family manages the station for generations. They were great. I would like to like them.
+My name is Christian Dior. I manage the best station in Flaris.
+First You need to buy a broom or a board in order to fly. This will get you to the station. \n 2 Drag your board or your broom in the lead slot in your inventory or double-click on your board.
+Third You can start your aircraft when you press the spacebar.
+4th While you press the right mouse button, you can move your head in the direction in which you want to fly. You can also use the W, A, S, D control on the keyboard.
+5th Here's a tip. If you're using the right mouse button double click, then you can control the flight control with the mouse movement.
+6th Anyone can fly at level 20, when a board, a broom or other aircraft used.
+It's all about flying. From now on it is in your hands. Pleasant flight.
+First If you approach while flying a monster, a rectangular box appears as a marker for the selected monster.
+Second If you press the TAB key, you choose the destination automatically. The same happens when you press the right mouse button.
+Third If you're in the vicinity of the monster, you can attack it with the left mouse button or pressing the Insert key. \n If you press the Z button, you follow the monster automatically.
+4th The items from the monsters are automatically transferred to your inventory.
+5th Each class can attack from monsters by the board. However, this is limited to melee. The use of magic and ranged weapons attack is not possible.
+6th There are many different aircraft, such as boards, brooms and flying machines from the cash shop.
+A pleasant flight and enjoy exciting battles.
+Please remember what I told you. Well, have fun flying!
+It seems here that I belong. Is not that right?
+Every life will disappear. Piece by piece. They are destroyed during this play.
+My name is Domek Ilujian. I am the way, Bill Posters. I write the life of Roentel, the Bill Posters heroes.
+There is hope because there is a possibility. You have probably noticed this possibility.
+#b#cff0000ff You want to see the results of the last Guild War? See for yourself #nc#nb
+Your courage and your wisdom will lead your guild to victory.
+I am the administrator guild war. I am responsible for the administration of the prize money, the return of the registration fee and rankings.
+Good luck in Guild War!
+The nature madrigal is really a masterpiece of God. The more you know, the greater the mystery.
+Monsters such as these Clockworks are a permanent pain. They complicate our research very much.
+My name is Dr. Estly. I study the nature of madrigal with my two brothers.
+Please visit me at any time if you want to know something about the monster.
+You must not help the other. Help yourself first times! How can you help others if you can not help you there myself?
+I had many difficulties to survive, before I became Assist. I hope you are doing this too, because there is no other way to be an assist.
+I'm Captain Edward Elic from the job center in Madrigal. If you want to be an assist, I'll help you.
+Help yourself first!
+I am a happy Eoners!
+My methods Poll is very strong and people believe it until they see it.
+My name is Eoners Archer. I am one of the soldiers of Kyon. Nobody can fool me in terms of something magic.
+Kyon loves!
+Citizens of Flaris, everything will be fine.
+Flaris is the most beautiful city in Madrigal. She is very small, but it is still the capital.
+I am the mayor of Flaris. I carry this responsibility.
+#b#cff0000ff We have guild competitions every Saturday! #nc#nb \n Please ask me if you need information.
+Hello. We have every Saturday guild competitions. We seek the strongest guild in RoC. To participate, please go to the guild war manager that you find in Flaris on Channel 1. Best of luck.
+Hello. We have every Saturday guild competitions. We seek the strongest guild in RoC. To participate, please go to the guild war manager that you find in Flaris on Channel 1. Best of luck.
+Best of luck. May the best guild win.
+
+This book is for the public, so it should be fun.
+My name is Gerg Hambert antes. I'm a famous writer and chairman of the publishing house.
+You should wait for my book. It will be great.
+We, the soldiers of Kyon, are a family!
+I am the Shadow Avatar in Madrigal revive first, because it was sealed at the top of Roentel. You'll see.
+My name is Ghalade Elore and I'm one of the soldiers of Kyon. I'm a legend in the military art of war.
+Victory for Kyon!
+The breath of Rhisis will protect your mind and soul. The tears of Rhisis will revive you.
+People look down on us, because we do their work. Stronger than she, but dumb as they say! They are no better than us! Do you understand?
+No thank you! I will not even talk with people. Get out!
+Say yes just never with me? NEVER AGAIN!
+We are waiting for your next adventure. Come to us!
+It's your turn. The test is not over yet.
+If you're not brave, think not dream of going there ...
+It is premature, if you want to fight them alone. I can not let you.
+You want to challenge me? You are not qualified. Go to North Flaris.
+You'll find the one that can protect thee. He is a writer.
+Not now. You are not qualified to challenge him.
+Want to know who I am? I'm not there yet. That's all.
+Farewell, Brave.
+Not so much misery around. What we do is not good, right?
+A large red star sank on the horizon, the only remaining stars were shining so brightly.
+My name is Guabrill Elldoradin. I am the way blade. I draw the life of witches, who was the hero Blade.
+They will never be forgotten, not even in the future, because they are heroes.
+#b#cff0000ff If you are brave and clever, please come along! \n The guild war is waiting for you!#nc#nb
+You should use your courage and bravery against others! You can do it right here and now.
+I am the administrator of the guild wars and I am responsible for the registrations for the guild war.
+For the honor of the guild!
+Our will, our anger and curses everything in this world disappear.
+We are superior to humans. Of course we are! You have to admit it, even though they do not want it. Do you understand?
+I will bring all the people who are interested in me, to silence. I'll tell you anything. Provided that you?
+It's annoying and I want to finish it.
+You do not want to know who I am. I exist and I do not exist, that's all.
+Hmm .. Decades have passed since I've started to work here. Damn it!
+The world will rise from the evil, and there are eight shrines are against it. We are waiting for them.
+My name is Kudo Hormes. I am the strongest of Madrigal!
+The past record is a great job. Yes you can say that again.
+Draw your sword and track down anyone stand in your way. Go ahead Mercenary!
+The three most important things are for a Mercenary instinct, precision and speed. Once you've got three you can call yourself a Mercenary.
+My name is Hyuit Jenive and I am the Director of Job Centre in Madrigal. I will help you become a real Mercenary.
+Keep your pride, courage and hope
+Can I help you? If you have questions, ask me calm.
+vocNpcIs-open1.wav
+vocNpcIs-open2.wav
+vocNpcIs-open3.wav
+
+Hello, may I help you?
+My name is Trinity, and I manage the helper in Flaris.
+Perhaps you've seen other helpers who look like me.
+You seem confused. Do not worry, because we are sometimes. I wish you a pleasant day.
+It always prevails in spring Flaris. But be careful. There are many monsters outside of town.
+Before you leave town, you should speak with many people. Especially with those who have a golden exclamation point above her head.
+There are a variety of shops in the city. Wherever a particular building is, you can find people selling their homemade goods.
+Each shop sells different products. But look carefully at yourself first, before you fall prey to any scams.
+Please assure yourself that you are sufficiently Dost food, potions and ammunition with you. In the town you will find everything you need.
+If your HP drops to 0, then you'll swoon. Pay attention to the display, especially in combat.
+But do not worry if you fall unconscious. There is a machine for the revival in Flaris called Lodestar.
+She brings you into the city and revived you again.
+vocNpcIs-close1.wav
+vocNpcIs-close2.wav
+I hope you can enjoy the adventure.
+vocNpcIske-open1.wav
+vocNpcIske-open2.wav
+vocNpcIske-open3.wav
+My name is Edward. I cut hair.
+vocNpcIske-close1.wav
+vocNpcIske-close2.wav
+vocNpcIsmeralda-open1.wav
+vocNpcIsmeralda-open2.wav
+vocNpcIsmeralda-open3.wav
+My name is Trinity Ismeralda. I'll show Flaris.
+vocNpcIsmeralda-close1.wav
+vocNpcIsmeralda-close2.wav
+vocNpcIspim-open1.wav
+vocNpcIspim-open2.wav
+vocNpcIspim-open3.wav
+My name is Trinity ISPIM. I'll show Flaris.
+vocNpcIspim-close1.wav
+vocNpcIspim-close2.wav
+VocNpcIsruel-open1.WAV
+VocNpcIsruel-open2.WAV
+VocNpcIsruel-open3.WAV
+My name is Trinity Isruel. I like Flaris.
+VocNpcIsruel-close1.WAV
+VocNpcIsruel-close2.WAV
+Do you want to do a job change ?
+Can you do me a favor? Please?
+Today there are many complaints about the machines, which I once sold in Saint Morning and Darkon. I should have kept them in the better eye.
+My name is Jeff Prosise and I'm the developer of the machines in Flaris. Oh, Kimberley is my wife. It leads the people through Saint Morning.
+Please tell me the next time something about the world outside the city. See you soon.
+Oh my god .. the Ddukguk is gone! Oh, what shall I do now .. So help me but please someone!
+I always wanted to become a chef, and finally I became one. That I experienced on my old age may. I could not be happier than I am now.
+My name is Juglin Girliart and I'm an aspiring chef who Losha Food Shop in Lala helps.
+Happy New Year!
+
+What can I do for you?
+Boboku is so virile, strong and friendly, but his belly is so thick.
+My name is Trinity and I am Juria the city manager of Flaris. I hope I can help you.
+Spraying the blessing of Rhisis over the world! Rhisis spraying the tears from all over the world, Assist!
+An assist should have the willingness to help or it is worthless.
+My name is Natalie and I am the director Lumarka in the job center in Madrigal. I will help you to be a true Assist.
+The desire to help. Remember that.
+It is up to us to lead you on the right track.
+There is something that ought to do what you want. Would you help me?
+You have saved the world and enjoying our admiration.
+I am one of eight ways, and my job is to write the story of the hero down. This is the will of the great Radion been.
+The heroes are always with us in spirit.
+There is a hero who is always in spirit with you.
+Ladies and gentlemen, this is a legendary place, the Plain of Bubble, which was originally created by Bubble in 3 days.
+The whole earth begins to tremble with fear when the giant sword is thrust into the earth.
+The blast shattered the sword to the heavens and the earth splits the huge ax. The Downfall, makes disappear all the words, silence ..
+You want me to tell you Hello? Never! Although I live like you humans, but I'm definitely different than you! Remember that!
+Me? I am glad that you want to know more about me, My name is high-Dwarpet Langdrong Clo.
+Stop torturing the Dwarpets or you get in trouble.
+My name is Flaris Pang. I am the oldest son of the Pang family, which manages the Lodelight for generations.
+Here are the best food of Flaris! Come to me, the grocery store!
+What can I do for you? Are you okay?
+Currently living together, my younger sister Loyah, my trainee and I Sotta. To live together with others makes me so happy.
+My name is Losha Encline and I run a shop for food. I'm still young, but I'm the best cook in all of Madrigal.
+Please visit us again. There will always be something tasty for you.
+Here are the best food in the cook top Loyah, throughout Madrigal.
+All the food at this store was prepared by me and that is why it tastes so delicious.
+My name is Loyah Encline. I am pursuing the cook and food shop together with my older sister Losha.
+Ciao!
+You can buy this shield for the Vagrant.
+~ Laughs ~ here you can choose from a variety of objects. ~ Laughs ~
+My name is Luda and I am the owner of the Vagrantenladen. I opened the shop after Boboku Boboko and have begun to sell Acrobat armor, shields, and held Vagrant disrobing.
+Live the adventure!
+Everything you are looking for, you'll find in the business of Lui!
+Here are my questions to you ..
+I can not believe that my younger brother Rooney had something to do with the incident. He went and said that he would never come back.
+My name is Lui Keraldine and I run a business in Flaris. People call me the friendly Lui!
+Visit me again. Maybe next time I'll give you discount!
+Anyone who wants to be an assist, may be blessed by God.
+You have to train on, so you can repent.
+My name is Ah Maki. I am the Assist Master and I am responsible for the Assist training.
+The blessing of assists will forever be with you.
+Have you ever dreamed of a fantastic and magical world? Makes the magic shop of Marche, it may be possible!
+Please solve it as soon as possible.
+My teacher Mule is in trouble. He had to do with a bad accident and now he's on the run. I'll probably never see him ...
+My name is Marche Hordin and I run the magic shop in Flaris.
+Thank you for visiting. See you soon!
+Oh .. The history of Madrigal .. This is strange. But there was something ... definitely ..
+Hello ~ Do you know about the history of Madrigal? No? Hmm .. I myself do not know very much, although I am a historian.
+My name is Martinyc Tictraibet and I am a historian. My name is somewhat complicated.
+Bye and see you soon.
+A world full of adventure awaits you. Come to me, if you're level 7 or higher.
+My name is Mikyel and I offer to the requests of the citizens of Flaris as quest. We offer each of them from level 7.
+Mercenary is to be no job for everyone. All other jobs besides the Mercenary are garbage. Yes they are rubbish!
+No one can become a Mercenary, without knowing the great Mustang. Whether you are a Mercenary or not. You have to know me!
+I'm captain of the Mustang Loid job center in Madrigal. I am responsible for selecting people for the Mercenary, the best job of all! You should be proud to be coached by me.
+Bye, you young guys.
+Rejoice my child. Good boy.
+We want to move to Flaris to my husband. Unfortunately we have not yet received our naturalization certificate.
+I'm Nina Hori.
+Good luck where ever you are excited. Thank you.
+The weather today is ... Hmm ..
+What can I do for you?
+Predicting the weather is only possible since we built the observatory. So I think that the building is a valuable device!
+My name is Noier Hedltern. I built the observatory and manage it well.
+Bye. Your future is glorious.
+Hello. Welcome to the City Council Flaris.
+There is a library to the left of the City Council and there is the reception desk on the right side.
+I am a public representative of Flaris and I help the Mayor to develop Flaris. We are always there for the citizens.
+For Flaris!
+Anywhere where I can relax, I'm home.
+My ability is to peel the apples! You do not even move my hands as I can see!
+My name is Phoho others. I am one of the soldiers of Kyon and I'm the best with the sword!
+Kyon bless!
+Mom, it's cold.
+We will go with my father come here. Actually, I do not like it, but ..
+My name is Mathias Hori.
+Hmm. It seems as if more and more people want to be heroes. I never thought that I still experience.
+It is said that eight meteorites fall from the sky, before the world ends. It's a sign .. Will the world be saved or they will perish in the ruins? I'm still waiting for that day.
+As one of eight ways, I am responsible for recording the history of heroes. This is the will of the wise man Radion.
+Will dry up as the water never, so the story of heroes will never be forgotten. It will exist for all eternity.
+Nothing is easier than making money! Because you vote for me, right?
+Go! Get out! I do not want to talk to poor people. Bullshit!
+I'm Rudvihil Tailerz, the billionaire from Flaris. My passion for collecting rare objects.
+Think first, then the money will come to you. Okay?
+Soldiers! Raise the blue flag of Natalie! We exist for the people! We fight for the people!
+The darkness is weakened, where ever we show up and a new hope will shine.
+My name is Ryupang Silog. I manage the house of Offerep and I lead the blue flag of the soldiers of Natalie.
+Confidence and trust will lead our soldiers.
+What about the summit from there? Huhuhu, which is funny.
+The sky will darken and raise a mighty storm. Then the lights will flash 8 and everyone who sees it will disappear.
+My name is Segho Pesin. I'm a climber and I manage the training hall of Roentel. My dream is to climb every mountain in Madrigal.
+Our current target is here!
+Hmm .. There is something in the cave ..
+Here, have one you can do that.
+I write the story of the heroes down with my 8 students. I just do not want that history is forgotten ...
+My name is Radyon Angamel. Some people call me a sage, but I'm just a man who has lived too long ...
+You .. Hmm .. Forget it. Bye.
+Okay. Cut the raw fish and cooking rice! We make sushi!
+Well, a little raw fish cut neatly, take some rice and then give two cents. Huhuhu ..
+My name is Sotta Segakku and I'm the best sushi chef in Madrigal! Well, I mean in the future. You'll see that soon I'll be a busy man!
+Hi, I'm the best sushi chef! Yuhu!
+Soldiers gathered from Kyon, you! Move! Move!
+There are eyes that stare at the eight heroes. These are the eyes of the creatures of this world.
+My name is Teshar Testarotsa. I am the leader of the soldiers of Kyon and I manage the building of factories.
+What the ...!! You're such a Beckstein!
+Ok, let's go tomorrow.
+There is no one who can swing my hammer! Yes, definitely!
+My name is Tomba hammer. I am a soldier of Kyon and I am a master of forging.
+Prices Kyon!
+Did you ever see arrows raining from the sky? It is called a hail of arrows.
+Here we go. It is your duty, not your choice.
+We, the High Dwarpets are different than the normal Dwarpets. Do not try to compare us with them.
+About Me? Want to know something about me? Ok, listen. I am the Dwarpet, hate the people. Got it?
+Bye.
+Want to play with me?
+Why not take one. If you make it? Ku ~ he he
+Want to play with me? Ok!
+I'm Ancimys. I am very classy, elegant and educated.
+My name is Ann Peltrot. I'll lead you through Saint Morning and manage the garden of Rhisis.
+This is Saint Morning, the holy city. \n Is not it peaceful? I am very proud to live here. \n However, since there are a lot of monsters out there.
+You should not rush into anything and will inform you and only you view the city. \n It is an advantage if you visit all the dealers and are preparing your trip.
+Everything you need to get you in the business of Bill!
+What can I do for you?
+Tina and I love each other very much. However, we meet secretly because Bulrox, my teacher, and Karin can not stand. ~ Sigh ~
+My name is Bill mountains wet and I run a business in Saint Morning.
+Bye! Please come again!
+Do you need anything special? This is a special pot.
+After what you are looking for a pot? These pots were made by me and are very special.
+My name is Bowler Clo and I run a small pottery shop.
+Please visit me if you need a special pot.
+Shields have strength and beauty. You can shop in the shield of Bozman be found!
+What can I do for you?
+It seems that Bulrox not like me. Is it so bad that I decorate shields? I think it's nothing serious, when a sign looks nice.
+My name is Bozman slope divider and I run the shield shop in Saint Morning.
+Thank you, that you visited me. Until next time!
+I'll show you the best drama of Tantalus.
+I love the story of the hero. Therefore, I collect books about them. Do you know the book series: Clash of Heroes? This is a great series.
+Tantalus is the best troops. Not only in Saint Morning, but in all of Madrigal. I'm Brodeay the leader. Pleasantly.
+Our troop is the best! If you come, I'll let you in for free.
+Check out the best weapons that have been made with the power of the boom boom stick of Bulrox!
+What can I do for you?
+Bill? It seems as if he secretly meets with Tina. Well, I do not care, because I'm happy. It is so nice and polite girl. The problem is that thick and moody person. Whoops!
+My name is Bulrox Shainante and I run this gun shop in Saint Morning. Bill is my best student. He is very smart.
+Bye. There is nothing that you can not defeat with my arms.
+Shields for sale! Please line up.
+You're in the right place if you are looking for a good sign. We sell only the highest quality.
+My name is Colack. I opened this shop, as Bozman has begun, armor for sale Acrobats.
+Please visit me again!
+Saint Morning is the best place of Madrigal! The nature here is a blessing from God!
+Please do it as quickly as possible.
+There are several Mascquerpets in Saint Morning, so I always plenty to do.
+My name is Dr. esters. I study the nature Madrigals together with my two brothers.
+Please enjoy the beauty and fascination of nature.
+The history of Madrigal is very mysterious. Do you agree with me there too?
+The story should not be hidden, no matter how bad it is.
+My name is Gothante Destratin and I am the chairman of the Association of Historians. You can call me Gothante.
+You have to know definitely know about the past. Got that?
+Those who want to be like Magician, come to me! My name is Hee and I'll tell you what the best is the Magician!
+Magician is the job to the best of my knowledge, the most unique power and brilliance. I agree with you, right?
+I am champion Hee Lyu. I am Master Magician. I am responsible for finding new Magicians.
+The light of the Magician will always protect you!
+The Saint Morning Hall is the best building in Madrigal.
+Congratulations. Now you have a guild. Well done!
+Hmm .. It seems that you're not the party leader or there are no three members of the party. However, it may be that you left in the last 48 hours or a guild disbanded.
+The Saint Morning Hall is an important institution. The city council is the symbol of Saint Morning.
+You do not have 3,000,000 penya. Please bring me the amount or I can not allow you to create a guild.
+My name is Helena Obette and I am the deputy administrator of the municipality of Saint Morning.
+Tell me if you need help.
+Have you found something rare and valuable?
+Have you found something rare and valuable? Can I just have a look? What? Do not you? Shame to hear that.
+I am a collector of rare and valuable items. But now I give my information to rich people who want to expand their collection
+Have a nice day.
+....
+The madrigal Laboratory is in the Saint Morning Hall and is the largest institute of Madrigal. The magical flying machines were developed in this laboratory.
+My name is Heltung Mondugane and I am the chief researcher for the project in two madrigal Laboratory.
+I hope we'll see you again soon.
+My name is Emaldhan Herth and I have the task of guiding you through Saint Morning.
+My name is Janne Orgriman and I have the task of guiding you through Saint Morning.
+Please find my child! Please ... Please ...
+My child is a very sweet and has a beautiful voice .. *Smile*
+My name is Natalie. I moved a few years ago to Saint Morning.
+The name of my daughter's Jingyoung. Please tell me if you find them.
+In a healthy person is a healthy mind! Here are the delicious food from Karin! It is very healthy!
+What can I do for you?
+I like neither Bill nor Bulrox. How can my daughter just such fellows like .. This makes me mad!
+My name is Karin and I have been an Sharafobhan Food Shop in Saint Morning. The beauty of Saint Morning is my daughter Tina.
+Bye! Enjoy a healthy meal anytime!
+My name is Kimberley Prosis and I have the task of guiding you through Saint Morning. Jeff in Flaris is my husband.
+We offer quests that are given by the citizens of Saint Morning. These quests are reached for each level of the already 27th
+Welcome. My name is Lancomi and I am the chairman of the Quest Center in Saint Morning. We collect quests from the inhabitants, and list them here.
+My name is Leann Hentte and I have the task to lead you through Saint Morning.
+My name is Saint Pang. I am the second child of the Pang family. We manage the Lodelight for generations.
+Honor the will of Rhisis! Facing the wrath of Rhisis! Say the curse of Rhisis!
+Magician to be needed spiritual strength. You can be a real magician, if you do not train your mind.
+I am the Director of Job Centre Lopaze Jenip in Madrigal. I will help you to be the best Magician.
+A strong spirit! This is the identification mark of a Magician. Please do not forget.
+Want to be great and powerful magic can use? Then you should visit me!
+Well, there are a lot of things that I ask you must.
+I've heard that Mule is in trouble. In terms of magical abilities Mule was better than I .. What a shame. I think Marche has much to do since the incident ..
+My name is Martin and I have been an Scarapus magic shop in Saint Morning. I am also the chairman of the study association for the study of magic.
+Bye. I hope your path will be illuminated by the magic.
+Oh, great! Super! I want one of them!
+I like special things that no one has .. and pretty girls too!
+Hey you! I'm Mayun song. I'm really cool and you feel determined that I'm just a spoiled child. Not so!
+Bye!
+Welcome to the Morning <Saint Station>! We offer information and flight information!
+Their blood will soak the earth, and their cries are blur in the sky. Then everything will follow their will.
+My name is Parin Hoavent and I am a descendant of Lillip. Currently I am learning from Tina, how to manage the station.
+We offer our customers a special service at the Saint Morning Station!
+This is strange .. It's crazy .. Hmm .. * * Speaks with itself
+Oh! I was so engrossed in thoughts that I have not noticed you. Pleasant to meet you.
+My name is Porgo Berldent and I am the Chairman of the Study Association for the Study of Verschindens in Saint Morning.
+Want to work for our organization? It's okay if you do not want.
+Hello!
+There are so many rare and valuable things in the world. I will never die, before I did not get any. Never.
+I collect everything in this world are rare and valuable. Some call me the odd collector.
+Bye! Please come to me unless you have something rare or valuable!
+Oh! Be careful, this is very important! It is an ancient document!
+These ancient documents should be handled with tact, because they are old and fragile.
+My name is Rovanett Ganelis. I keep the old documents in the library of Saint Morning.
+Please visit me again if you want to read any documents.
+Citizens of Saint Morning, are you happy? How are you?
+I walk through the city and question the people of Saint Morning. Can I help you?
+I am the mayor of Saint Morning. I carry this responsibility.
+Saint Morning!
+
+I would like to ask you a favor.
+Bill and I love each other very much, but my mother can not stand him. Therefore, we meet secretly ...
+My name is Tina and I Sharafobhan manage the station in Saint Morning. The woman who sells food in Saint Morning is my mother.
+I hope you enjoy flying.
+This is a cat, not a lion.
+My God ... You're so mean ..
+Catch him!
+I practice just Nummer3. What do you think of my acting? Is it good?
+Our troops, Tantalus is one of the best troops. Sorry, but you could wait a little? We are practicing.
+Tantalus will always be there for you.
+Oh, Sylia. Well, I will separate me from you. Please leave me alone.
+Sylia, please closing your window. I will not see you.
+At the moment there is nothing I could do for you. Farewell, Sylia.
+What can I do for you?
+Nagata I practice the piece and the gold chain. What do you think of my acting? Is it good?
+God. Nadine is one of the ring .. You desire it so much?
+My window will be open to you forever.
+Eric, I'll love you forever. Please come back.
+
+
+Will you stay with her forever. Let us go home.
+You! Why you can not see it?
+What can I do for you?
+Uuuuahhah ... Uahauaahah.
+Where is my daughter? No one has seen?
+My daughter .. oh my god .. her husband is a shabby fellow. Is there something I can do for you?
+Can you do me a favor?
+The whole world was bewildered, and the only thing you hear is whining.
+Want to carry this burden all your life? Do you have the determination to be a Magician?
+It depends on you, what you choose. But it will not be hard to bear the burden if you decide for yourself.
+I am the Magician trainer Wingyei Spero from job center in Madrigal. You've come to the right place if you want to feel the magic power of the Magician.
+For you believe yourself to RoC!
+Will you use magic? Then you should visit the magic shop of Haven!
+Whatever you choose, it will be your duty.
+To be honest .. I love deeply scoring. However, I'm not sure if he would accept me, Classify .. I am older than him.
+My name is Bgeoner Haven. I run the magic shop here in Darkon.
+Take care ~
+There are several items of the Nomads! Come to the business of Tandy!
+What can I do for you?
+We are just traveling salesman, but we are the union Khan, known throughout Madrigal for our various products.
+My Name is Khan Tandy and I sell a variety of goods here in the village of the damned forest nomads.
+Enjoy your flight.
+I will do my best to make the residents happy by Darkon. Trust me.
+What can I do for you?
+I turn my rounds to me the opinions of the citizens of Darkon to listen. Can I help you?
+I am the Mayor of Darkon.
+For Darkon!
+Hmm .. It seems that you're not the party leader, or you have less than 3 people in your party. However, there may also be that you've resolved before two days ago, a guild or leave.
+Are you ready to create a guild? If not please do. I'm very busy.
+Guild create
+Continue
+
+Get out if you have not trained enough!
+Finish what you started first!
+Only you can do anything!
+Wait a little up to the challenge.
+Bring me three Ruby of Joy, Anger and Sorrow. Then I'll take you to a special place.
+I can not do anything for you, as long as you do not have to put 3 Ruby of Joy, Anger and Sorrow.
+I will lead you to a special place, if you bring me all the Rubies.
+Are you curious about the place?
+Do not try to pump me .. Bring me just the Rubies, then I will lead you to the place.
+Goodbye, you radiate with hope ..
+Collect all Rubies. A great challenge awaits you.
+Whoops! I'm bored! BORING! Is there anything funny? I'm REALLY bored!
+What do you want? Huh? Quick, pick something!
+Do you know something funny? No? Go away, you fool!
+What is it? Is it funny? Hmm .. Idea .. I do not think it is funny ..
+Thanks to you I had so much fun. You must come again the next time, okay?
+I'll give you a bead, if you bring me Cakes Rice.
+I'll give you a red bead, if you bring me 1000 Rice Cakes.
+I'm Evil Tobby, the eldest of the brothers Ivillis.
+Happy new year .. No. .. No. ..
+I'll give you a bead, if you bring me Cakes Rice.
+I'll give you an orange bead, if you bring me 600 Rice Cakes.
+I'm Evil Dorry, the second eldest of the brothers Ivillis.
+Happy new year .. No. .. No. ..
+I'll give you a bead, if you bring me Cakes Rice.
+I'll give you a yellow bead, if you bring me 300 Rice Cakes.
+I'm Evil Nana, the third oldest of the brothers Ivillis.
+Happy new year .. No. .. No. ..
+I'll give you a bead, if you bring me Cakes Rice.
+I'll give you a green bead, if you bring me 100 Rice Cakes.
+I'm Evil Tubby, the fourth oldest of the brothers Ivillis.
+Happy new year .. No. .. No. ..
+I'll give you a bead, if you bring me Cakes Rice.
+I'll give you a blue bead, if you bring me 50 Rice Cakes.
+I'm Evil Pho, the youngest of the brothers Ivillis.
+Happy new year .. No. .. No. ..
+I'll give you a Seedling, if you bring me Leaves.
+I'll give you a Fir Seedling, if you bring me 100 Leaves.
+My name is Fir Dryad.
+I hope you succeed in everything.
+I'll give you a Seedling, if you bring me Leaves.
+I'll give you a Persimmon Seedling, if you bring me 300 Leaves.
+My name is Pers Dryad.
+I hope you succeed in everything.
+I'll give you a Seedling, if you bring me Leaves.
+I'll give you a Pear Seedling, if you bring me 600 Leaves.
+My name is Pear Dryad.
+I hope you succeed in everything.
+I'll give you a Seedling, if you bring me Leaves.
+I'll give you a Pine Seedling, if you bring me 1000 Leaves.
+My name is Pine Dryad.
+I hope you succeed in everything.
+Everyone wants to come to confession, to please me.
+When you summon an angel, and raise him, your offense (PK points) will be reduced. The better your dice are, the higher the probability that one is better angels to summon. To summon an angel can be, you need at least three dice.
+I am the priest in confession. Fill the Angel of EXP and pay me 1,000,000 Penya. Then I will send the angels in heaven, and your PK points will disappear at the same time.
+You have to pay for your transgressions.
+Please *cry* .. .. Help me somebody .. ..
+*Drop tears* Do you know where I might have lost Stationeries? I wanted to present it to my students the next day at school .. ..
+I'm the new teacher of the madrigal school magician. I am a little clumsy, but I'm sure my mage skills are the best.
+Please tell me if you have seen my lost Stationeries.
+What the .. .. Where are my Stationeries?
+The MONSTER! You have stolen my Stationeries!
+Hey you, I am a teacher of the madrigal school magician. Get out when you have nothing to do with me. GO!
+I said DISAPPEAR!
+Have you ever seen my Stationeries?
+Well, I'm sure that the monsters of Madrigal have .. ..
+Nice to meet you, I am the teacher of the madrigal school magician. Would you like to join our school and even more powerful?
+Please think carefully about my proposal and come back to.
+Valentine's chocolates as a gift for Valentine's Day ~
+I'll give a Valentine Chocolate Set, if you bring me Chocolate (event) and Milk
+Hello! Hi! I am a messy cook in training!
+See you soon!
+Oh my god .. .. What should I do .. ..
+I apologize for the error of my most formally apprentice chef .. ..
+Welcome, I am Luv the chef and make the best chocolate in Madrigal!
+Will you not even taste the best chocolate?
+Spring is here, collecting Seedlings!
+This spring, we have mysterious Seedlings, which can be transformed into a gift or a Young Seedling, if you double-clicks them.
+Hello ~ I am the Seedling nurses together and take care of the Seedlings.
+Please find our Seedlings!
+Nature is life!
+This spring, we have mysterious Seedlings, which can be transformed into a gift or a Young Seedling, if you double-clicks them.
+Hi hi ~ I am the Forest Keeper!
+You do not want help? Then get lost!
+Please take care of nature!
+This spring, we have mysterious Seedlings, which can be transformed into a gift or a Young Seedling, if you double-clicks them.
+Let your imagination Madrigal!
+Do you love nature? Prove it!
+Hey, why do not you visit the National Park?
+This spring, we have mysterious Seedlings, which can be transformed into a gift or a Young Seedling, if you double-clicks them.
+I want to make the ROC National Park to the most famous of all time.
+Bye!
+I know how I can make a delicious and invigorating drink. Ask me if you want one!
+Hello, I'm Pang.
+Look for the ingredients I have mentioned and come back to me.
+You can play Schnuck frills, if you bring me a coupon!
+I'll give you a reward if you win the game KAWIBAWIBO.
+Bye! See you soon!
+It is hard to survive if you go to Volcane.
+Only selected people can look Volcane
+Do not expect a response from me.
+don´t ask me anything.
+Want to have more power?
+The goddess of Rhisis bless you.
+It is very difficult for me to explain that and it's even harder for me to understand what I say ..
+Am I pretty?
+The pet is a vital partner for you in your adventures in Madrigal.
+The members of my family are the best <Pet Tamer> in Madrigal.You can make every pet to your partner.
+Of all my family I'm the best when it comes to Pet Taming. Come and visit me whenever you need help.
+How would it be if you had a fantastic pet?
+Speak not to me!
+You come here not over. I do not know when you'll happen here.
+To be honest, I'm very friendly (believe it or not ..)
+Good-bye.
+Please show how you feel about your treasure.
+If you think of someone, why do not you show the person how you feel during the festival stars?
+I bring love into all the world.
+Love is wonderful
+I want to be loved ..
+Sometimes it is better to give than to receive.
+I hope everyone in the world is living a happy life.
+See you soon!
+Weapons can not be stronger if they are not appreciated!
+What kind of gun did you? If you're not satisfied with your gun, bring it to me and I will strengthen them!
+Upgrading weapons is my job!
+You can still be more powerful with a strong weapon!
+Hey pssst,! Want a new board? Come here and I'll tell you how!
+Buy more, so you get more sticks! You can do it!
+Hiya! I'm Pang.
+We will put the new NESCAFE 3in1 Ultimate Hoverbike before, which is equipped with the latest turbo-drive. Want to hear it again?
+Good luck with your quest! Be certain that there will be a totally cool ride if you bring the necessary items. Then you get the NESCAFE 3in1 Ultimate Hoverbike!
+Good day, I work for the NESCAFE flight school!
+Madirigal is attacked by mosquitoes.
+Please catch the mosquitoes throughout Madrigal! I need your help.
+Hello. We are the mosquito control team, the madrigal, the inhabitants protected from the mosquitoes.
+Let's make a cool summer with the mosquito hunting have!
+Please give me everything is weird. I will reward you!
+Please bring me all sorts of mysterious objects, you can find. I will reward you well.
+I collect strange materials. Give me everything you can find!
+Please come again.
+#b#cff0000ffYou want to know which guild is the strongest?Then sign up for the 1vs1 Guild War and find out!#nc#nb
+In 1vs1 Guild War you can not only find out which guild is the strongest, but also what kind of member.
+I work in the Guild Center as a reward managers War I, but also for the registration and the inlet for the 1vs1 Guild War responsible.
+Let's find out who's the strongest fighter in Madrigal.
+#b#cff0000ffPlease visit me if you questions about the 1vs1 Guild War have or want to see the results.
+You'll find that you like the 1vs1 Guild War will give a kick with a difference!
+I work in the Guild Center as a reward managers War, but I am responsible for the reimbursement of filing fee and publication of statistics.
+Do you want to register for the 1vs1 Guild War? You really have courage!
+Rare, valuable items you are looking for? These are available only here!
+Want to buy something? Then bring me red chips. This will get you if you win the Guild War.
+I'm WaforWaforu, a merchant from Madrigal. Everything that I offer can only be purchased with Red Chips.
+Come and see what I have to offer! Were as good as mine, you'll find nowhere else can.
+Merry Christmas and a Happy New Year!
+Christmas is just around the corner, like every year! Merry christmas in Madrigal!
+I am the Santa Claus of Madrigal. I'm very busy because I need to bring gifts to all people!
+I hope you are well!
+Only the strongest can survive here!
+You think you're strong enough? Because I would think in your place again.
+My name is Mr. Harrold and I manage the arena. Just come to me if you want to return to the mainland.
+Believe to be the strongest!
+You should prepare yourself if you intend to fight.
+Be careful when you enter the arena. You can here at any time be attacked by other players.
+My name is Deek and I sell all the goods that are needed in combat. Here you can be attacked by anyone.
+It is not easy to create all the objects from the mainland to the island.
+Vote for Giants of War!
+Vote for Giants of War!
+Vote for Giants of War!
+Vote for Giants of War!
+VocNpclui open1.wav
+VocNpclui open2.wav
+VocNpclui open3.wav
+VocNpclui close1.wav
+VocNpclui close2.wav
+VocNpcbulrox open1.wav
+VocNpcbulrox open2.wav
+VocNpcbulrox open3.wav
+VocNpcbulrox close1.wav
+VocNpcbulrox close2.wav
+Do you think you're strong enough? Why do not you go visit once the PvP arena?
+You can fight without any restrictions. All characters who have completed the first job quest to enter can enter.
+My name is Ray and I am responsible for the PvP Arena. Hey, you look pretty strong.
+Be brave and do not be afraid to try it once.
+Let us plant trees!
+Why do not some trees planted in Darkon, and make it more beautiful?
+I take care of the forests in Madrigal. Madrigal is our home, so let them keep us nice and clean.
+Do you love trees? I love trees! Yes, I do.
+You need a collector? Then come visit me.
+What? You have never been collected items in the Collector Area? Then you have to try it absolutely! You can get rich!
+I developed and manage these collectors. I always try new versions of even better and quicker to invent collectors.
+Why do not you put away your weapons and use the Collector?
+Please find the monster who stole the pumpkin!
+Pumpkin porridge to eat and go, but the village with everyone ...What they went to steal the whole monster pumpkin .. Please get back to the pumpkin.
+Pumpkin porridge taste when I see it, you'll know where to find me again not forget the taste.
+Tastes good and good and eat a lot of good porridge Pumpkin ~
+Those who come to me want to become stronger yiyeo ~
+Why do not you want to become stronger? If so, the things I asked the blessing of moahoh fax?-City as a gift box to give this tremendous.
+I am a priest of the goddess on Mt Enshrined by fax. Peuripeu through the world's quest for adventurers try to find out more're trying to lead a strong force.
+That you do not want to get the treasure box?
+I am the event hostess who is running the Prepaid Card event. \nTo celebrate the opening of our prepaid cards at Target and Staples, we are running on!
+Here is how the event works: \nBuy gPotato a prepaid card at Target or Staples. Go to our website and redeem the prepaid card for gPotato. At the end of the redemption process, choose a bonus item. A special gift box will be delivered to your inventory! \nOnce you get the gift box, come back to me, and tell me you wish to ¡°Redeem Gift¡±. I will then help you open your gift box, giving you a special bonus item!
+Farewell City balloon
+What could I do for Jiknyeo for ...
+Recently I was at the festival and Jiknyeo. And had a great time to sell them to different foods. But before you enjoy a good time while got up this sad ...
+I'm happy that my Jiknyeo happiness. I love to keep a smile Jiknyeo as far as you can about everything I want to tell.
+Caring people feel valued if you can not forget.
+He will not. The important silk disappear ..
+For the Tanabata had a beautiful shooting star had that fall, unfortunately, is getting antteoleo .. recently went to the festival with Altair. When I had a great time, but sad.
+Then do not do anything to meet Altair's just like I'm just happy to have itneungeot. Altair I hope soon I'm happy going to the present.
+This happy period Tanabata will pray for you.
+Players should, with courage to face the challenge of the Secret Room.
+Do you want the eastern region (Flaris, Saint Morning, Garden of Rhisis) win? The occupying guild receives taxes from the region and of the admission of the Forsaken Tower.
+I'm in charge of the Secret Room of the eastern region. You can do anything I ask about the Secret Room. I can give you also the tax rate for the eastern region.
+Spread the blessings of Rhisis around the world!
+If your guild is not strong enough, you should not even register.
+Do you want the West Region (Darkon) take? The guild will be filled by taxes and the western region of the admission of the hunting areas.
+I'm in charge of the Secret Room of the West Region. You can do anything I ask about the Secret Room. I can give you also the tax rate for the West Region.
+Rhisis may exist forever!
+Have fun in Silent Water.
+If you're of the opinion that low-ranking base maps are useless, come to me. I can change you 10 cards in a card.
+I am the master card. I felt bad as I've seen that the low-ranking players discard cards. I have therefore decided to exchange it.
+There are no useless base maps.
+I can not imagine a world without maps.
+Just Jewels can give you strength. Come to me and I will create a new jewel.
+I'm Peach and help Bobochan. I'm working on objects that have to do with high-quality jewels. I sell items and Scrolls of Pet Awakening for Pets.
+I love these jewels! You are so beautiful!
+Let us collect the Small Toothed Wheel!
+Please bring me these useless Small Toothed Wheel and I'll turn it into something useful.
+I am an inventor who produces something useful from worthless things.
+Come on! Bring me your Small Toothed Wheel!
+I love marbles!
+I've collected every single bead in Madrigal, but there is one that is available only by monsters. I want that necessarily.
+I am a pretty girl and I love glass beads!
+I love marbles!
+Happy Halloween. Want to hear a scary story?
+My story is now over. Please tell others!
+Hello. Today I will tell you a fantastic scary story!
+Why do not you stay for a while and she listens to you?
+Happy Halloween. Want to hear a scary story?
+Want to have your own room?
+You can now have your own room! Invite a few friends, or organizing an exclusive meeting with your fellow guild members!
+I produce high quality furniture and other household items to decorate your room so that you can. I am the best carpenter far and wide!
+If you have a beautiful home, you can pull rested and strengthened in the battle for Madrigal.
+Help me! The winter snow melts in Madrigal! Please save the winter!
+Happy new year
+I am God madrigal winter.
+Happy new year
+Happy new year
+Happy new year
+I am God madrigal winter.
+Happy new year
+Think of someone you like ... nice, right?
+Think of someone you love ... nice, right?
+Hi! My name is Grahoo, I follow the legendary Knight. The legendary Knight is always on Valentine's Day.
+Valentine's Day is my favorite holiday!
+As good-looking to be, is almost a crime ...
+Even a legendary warrior should not intimidate others.
+I'm Aberu, the legendary warrior. I get a lot of pretty chocolate girl sent. Always let me know.
+All the girls I find amazing.
+Hi! I'm Aberu, the legendary warrior. The king is always at my side. Not bad to be the right hand of the king.
+Hey, if you're not busy can help me maybe.
+I've got a problem. I need some ingredients for a special dish.
+I am the best cook madrigal.
+Come on, the new lord will be here soon ... We have no time.
+Cheer up, folks!
+May Rhisis protect you ...
+I'm Alice, who is responsible for the area Azria.
+Groove courage, people!
+Today is hiking!
+Come along on a trip!
+I am Oasis, your supervisor for the Madrigal hiking.
+The sports festival go!
+Who wants to do quests in Harmonin, ask me!
+Hi! I'm Jano, I Manage all quests in Harmonin. In recent days, many stores were stolen from the Masquerpets. On the one Masquerpets reward is offered.
+I currently have no quests for you, sorry. But here is a lot going on.Check back later, just past.
+My name is Jano. I manage all the quests in Harmonin. Whenever adventurers are needed, I am the contact person.
+There are many quests, try again later.
+Welcome! Here you'll find plenty of adventure equipment.
+Hi! Pick something out, I'll make you a good price.
+I really wanted to be even more adventurous, but had not then what it takes. Therefore, I take you under the arms and equipment to offer favorable.
+My name is Luka. I represent the shopkeeper Khalderas. I also sell themselves in Montaru base camp.
+Well, check back soon.
+Welcome! Experience the beauty Khalderas.
+The beauty Khalderas 
+Although I am no longer the youngest, but exploring a new continent, I'll take it from me!
+Hello! My name is Vespu, I am the leader of the expedition.
+Well, let's break and discover the wonders Khalderas.
+The beauty Khalderas
+Hachja, I was once as young as you, the good old days.
+The beauty Khalderas
+I think the jungle much nicer than the gray cities.
+Tells you the name ESCOP something? I'm ESCOP IV, descendant of the great Esop.
+Be careful on your return journey. Here lurk everywhere Masquerpets nasty.
+Hello! Welcome to Harmonin!
+The beauty Khalderas
+Hehe ... Everyone wants to Harmonin now. I'm looking so so!
+I'm Ryan, historian of Harmonin. I hold the events during the pioneering days of Harmonin for posterity. This will be an exciting chapter in the history of madrigal.
+Good-bye! And do not forget, in the history of the future lies.
+Hey ... Harmonin is still breathtakingly beautiful, right?
+The beauty Khalderas
+The country is still unexplored, and every day a new adventure awaits. It was a good decision to emigrate to Harmonin, do not you think?
+Hi! I'm Lasa. I came together with Ryan after Harmonin, but we're just friends.
+You are certainly busy. Do not forget to stop by on occasion to come.
+Can someone do me a favor?
+The beauty Khalderas
+The blue ocean ... white beaches ... Ah, I can not wait ...
+I am Melon, the owner of Melonbekery.
+Hopefully you can help me, if are you feeling better.
+Monster stole some of their raw materials. I'm sure someone is planned!
+Monster House last night that I broke in and stole the brewing machine .. \ n Festival I'm .. um
+I said to Augustine. Please help. I'm known for my brewing skills at the Madrigal. I can not leave the place too busy.
+I hope to change his mind. Materials that can change the fees and got rewarded. I need quickly.
+Venturer you! Please listen to my story!
+I do not get him and the gentlemen ...
+My name is Rose at the peak. Actually, a secret, but I mabeopsonyeoya ..
+Way to save the world like it!
+The world's ready to prove your prowess? How do I prove I'll tell you!
+Prove a lot of brave warriors jigireul hope ...
+Hello! Roy, the hero of the car! I am the warrior hero.
+Brave, you can prove me whenever you get him back!
+Protect yourself from a vampire!
+A vampire in the dark hours of activities do you usually careful ..
+Hello! To prevent the threat of vampires that is Van Halen!
+If at any time felt threatened me to get him back!
+Now challenge your knowledge!
+Leave a quiz with a lot of people off ..
+Hello! I have all the knowledge of the world is called Ethnikos.
+Knowledge to get me to get him back whenever you want!
+Madrigal's wisdom to find the best.
+Leave a quiz with a lot of people off ..
+Hello! I proceed to the quiz to help Ethnikos to tongyirago.
+Add to study
+Do you have your own beauty?
+Outward beauty and inner beauty in the world have very many people.
+Hello! I miss the most beautiful woman in Vietnam is chosen.
+Beauty are cultivated
+Comfort was outstanding.
+To the desired destination safely and quickly and will be enshrined.
+Hello. I like to help the guild move fast and secure for you is called the Lorraine.
+Travel to making fun ....
+Get your guild are a symbol of the castle
+Everyone wants to have one or maybe want to have the space to socialize.
+Hello! I offer all the guilds and guild house to the castle is the manager.
+If you want to camp at any time, please find me, please!
+Merry Christmas!
+Can a white Christmas ...
+Hello. I said to Romeo.
+I wish you a Merry Christmas!
+Merry Christmas ~
+Can you feel the romantic Christmas ~
+Hello. I said to Juliet.
+I wish you a Merry Christmas!
+Madrigal is looking for a talented. I'm begging attention.
+If you want to be my mentor'll need a favor.
+Madrigal of the teacher that it's not easy to obtain.
+I must say Ishikawa Nice.
+If you want to mentor me and take another look.
+Welcome to the guild house.
+Guild House comes to comfort itjiyo ~
+Hello. I can manage items in the guild house.
+Time to making a comfortable ...
+Comfort was outstanding.
+To the desired destination safely and quickly and will be enshrined.
+Hello. I like to help the guild is moving fast and secure for you to belrosiahyirago.
+Travel to making fun ....
+If you want to get him back to me a powerful weapon ~
+Research to create powerful weapons does not seem to end .. Whew ..
+I make a weapon more powerful than the smelting technology professionals pride in is called Lady.
+The following are deulryeoju-more powerful weapons and to develop new technologies would create a ~
+When it's love that's not only dating. Family, friends and colleagues think it's also in love There is just one to keep in mind.
+I can feel the love in this town .. ? ? This is a circle
+Rumors of my Cupid sinyiyo ?
+Ahdyu
+You Happy New Year ~
+Wansonyubi Do you have a coupon? Follow me!
+Peuripeu adapt to events that are supported. Helpful, please let others do ~
+Peuripeu adapt to events that are supported. Helpful, please let others do ~
+I wansonyubi event is supported by officers. \ N wansonyubi ticket items in the event exchange offer, you can import.
+Hope you have a good time ~
+Gifts will be served a lot of good things
+Please find my lost bokjumeoni ~
+Evil minds of the Leasing yieobateun I bubble over you serve is a priest. \ N recipients of our gifts offer a lot of good things itjiyo
+We would like to have a lot of good work ~
+In use
+In use
+In use
+In use
+In use
+In use
+In use
+In use
+In use
+In use
+In use
+In use
+In use
+I have so much things to handle today.
+I'm of mixed blood, half Muran - half Human. I am as smart as a Human and as fast as a Muran.
+I'm of mixed blood, half Muran - half Human. I am as smart as a Human and as fast as a Muran.
+I'm Ruidan, I handle money and information.
+Good bye, Hope to see you again.
+I'm Huntrang, the 8th Chief of Eillun Town.
+It has been generations since Human explorers first came to the Grasslands. There have been many changes in Eillun since then.
+It has been generations since Human explorers first came to the Grasslands. There have been many changes in Eillun since then.
+The cat folk you see before you are known as the Muran. Since Hunt came, the Murans and Humans have lived together in harmony.
+You sure are a curious bunch!
+Eillun is in dire need of help, I hope there is one among you as brave as Hunt!
+The Muran have had to take shelter in Eillun as the Lycan have grown in strength over the years.
+The Muran have had to take shelter in Eillun as the Lycan have grown in strength over the years.
+I always try to help my neighbors, and when I find I can not help, I pray to Rhisis for them.
+I will pray for you.
+Magic is such a great thing. Don't you think so?
+My twin brother Howrang is the Arcanist Master. He may be better with magic, but I think I can still take him!
+My twin brother Howrang is the Arcanist Master. He may be better with magic, but I think I can still take him!
+Come to me for magical items.
+Magic is everywhere!
+I guarantee that the weapons that I make are the best in the world.
+This weapon here will easily slice through the strongest of foes.
+This weapon here will easily slice through the strongest of foes.
+I'm Kanrang. I sell the most powerful weapons known to Man or Muran.
+Come again!!
+If you want to show your power to others, beat the best!
+Hi.
+Hi.
+I'm Rarbadan. I'm in charge of the Arena.
+There will be peace in Eillun again!
+Don't worry about the safety of the village, we've stood our ground for a long time.
+Hey, you, want to have a battle? Well I'm far too good for the likes of you!
+Hey, you, want to have a battle? Well I'm far too good for the likes of you!
+It's embarrassed to say this myself, but, I'm the one who protected our village from Lycan 15 years ago.
+Come on, guys. Watch for our safety!
+There are so much interesting creatures in Kaillun, don't you think?
+I'm worried about our chief's forgetfulness. He's becoming more confused these days.
+I'm worried about our chief's forgetfulness. He's becoming more confused these days.
+I'm descendant of Hunt himself. It's my destiny to explore the Kaillun Grassland.
+I love working to help my neighbors.
+Hey, your armor looks very worn. Why don't you just replace it with something newer?
+Each of my brothers here run the shops in town. We are called the Kankaku Brothers, and we have whatever you need.
+Each of my brothers here run the shops in town. We are called the Kankaku Brothers, and we have whatever you need.
+I sell the armor in town. My brothers will be able to fullfill your other needs.
+Always be aware! You have no idea when the Lycan may strike!
+My shield is stronger than a dragon's scale. Go ahead, try it if you don't trust me!
+I ride on the shields for sleds in the winter. Hush! It's secret. Don't tell my brothers.
+I ride on the shields for sleds in the winter. Hush! It's secret. Don't tell my brothers.
+I'm Kurang, the youngest. I sell the most important equipment, shields. Why? Don't ask me so many stupid questions!
+Good bye, my friend. Come again!
+Kaillun is even more beautiful when seen from the sky.
+Everybody loves Rergantus, but not me.
+Everybody loves Rergantus, but not me.
+I'm Heirang, the station vendor. If you have any question about flying, feel free to come to me.
+Such a great weather! Perfect weather for flying.
+I am the FFA Mode Manager!
+This cake is for Rergantus, doesn't it look delicious?
+This cake is for Rergantus, doesn't it look delicious?
+Come to me when you are hungry! I'm the best cook in Eillun.
+If you get hungry, come and see me.
+You may find everything you want in Maurang's store.
+All the girls in town love Rergantus. He might be a little old, but he is still the strongest warrior in all of Kaillun.
+All the girls in town love Rergantus. He might be a little old, but he is still the strongest warrior in all of Kaillun.
+I'm Maurang, this is my store. If you need anything, come and see me.
+Come again!!
+Hahahahaha, can you feel my power? This is the Force Master's power.
+You may think you are strong now, but you have yet to realise your true potential!
+You may think you are strong now, but you have yet to realise your true potential!
+I may be of mixed race but don't look down on me, I'm the best of both worlds!
+You do not know yourself yet Human.
+I could kill you instantly. Nobody can escape from my arrows.
+Want to be stronger? Hmmmm, you aren't worthy, be gone!
+Want to be stronger? Hmmmm, you aren't worthy, be gone!
+My father was the best Crackshooter Master. I will follow his footsteps so that he can always be proud of me!
+It is pretty weird here.
+Everything you see and feel are made of elements. If you can handle the elements, you handle the world.
+If you can handle the elements as an expert, that means you are truely close to the gods.
+If you can handle the elements as an expert, that means you are truely close to the gods.
+Do you know my brother, Mawrang? He owns a magical store.
+Breathing is one of the most natural thing to do.
+If you want to make your weapon stronger, then come to me!!
+Don't talk about the Kankaku brothers in front of me. We are not friends!!
+Don't talk about the Kankaku brothers in front of me. We are not friends!!
+I'm Rutam, I'm in charge of item upgrading. Come see me if you need a little something extra.
+I always have a bad feelings that the Kankaku brothers are talking about me.
+Jewels have a power that matches their beauty.
+There is nothing more beautiful than jewels, that is what makes them rare.
+There is nothing more beautiful than jewels, that is what makes them rare.
+I'm Raia, master of jewels. I collect and combine jewels.
+I can't leave without my jewels!
+I build houses, thats it. Do you need my help?
+Houses are great for having parties, talking with your friends, and just getting away from everything for a moment.
+Houses are great for having parties, talking with your friends, and just getting away from everything for a moment.
+Eillun has great quality wood for building houses. Just tell me what kind of house you want?
+It's hard to talk with others. I just want to go home.
+Hey, you! Still don't have guild house? Hahahahahaha
+Why don't you buy your own guild house? Then everyone would envy you.
+Why don't you buy your own guild house? Then everyone would envy you.
+Did you call me chubby? Why don't you just tell me that I am fat?
+The guild house is always open to all guild members, Always!
+Don't throw away your Cards, instead bring them to me!
+My sister is Huri, the make-up master. Don't you think we are pretty?
+My sister is Huri, the make-up master. Don't you think we are pretty?
+I'm the card master Epie, I exchange 10 lower level cards for a higher card.
+Come again!!
+Skin care is a basic thing to do.
+ 
+ 
+ 
+ 
+How long has it been since the last time you got your hair cut? Why don't you try another style?
+ 
+ 
+ 
+ 
+Come and see what I have.
+Want to know who I am? I won't tell you, hahahahaha!!
+Want to know who I am? I won't tell you, hahahahaha!!
+I'm Rouboru, if you bring red-chips from the guild siege, I can exchange them for some strong armour.
+Come again!!
+Look for your pet, your soul mate!
+Sometimes, Rergantus looks at me. He must like me!!
+Sometimes, Rergantus looks at me. He must like me!!
+Muran are good friends with animals, and I am the one with the best relationship!
+It is such a lonely thing to travel alone.
+Hahaha. Can you feel this temper?
+Can you feel my powers? I can't even stay still!
+Can you feel my powers? I can't even stay still!
+My family has a fiery temper!
+Penetrate deep into enemy territory as fast as you can, that way you won't have time to be afraid.
+It's our destiny to serve those who Rhisis has blessed.
+Power is not just victory. The real power is saving others, not killing.
+Power is not just victory. The real power is saving others, not killing.
+I'm a direct descendant from the Orginal Human explorers. My ancestors and parents were just normal people, but I could be special with Rhisis' blessing.
+Sometimes, you can impact people stronger with compassion than with violence.
+Studying is the only way you can find the true you.
+Understanding my power could drive you crazy!
+Understanding my power could drive you crazy!
+Don't judge me by my appearance alone. You have yet to see my capabilities
+There is nothing more frightening than a strong obsession.
+#bHarlequin#nb, those are the ones who can get into the darkness with incredible speed.
+The further you enter darkness, the stronger you will become!
+The further you enter darkness, the stronger you will become!
+I was raised by Muran ever since I lost my parents by Lycans. I might look like a human, but I am more or less a Muran on the inside now.
+Even the Wind has a shadow, you will have to learn to hide within that before you are a true #bHarlequin#nb.
+Courage, responsibility and a strong mind, those are the traits that a #bTemplar#nb must have.
+Courage to lead others in from the front! Responsibility to win the war! A strong heart to fight the enemy, no matter their strength or number! Those are the skills a Templar must have.
+Courage to lead others in from the front! Responsibility to win the war! A strong heart to fight the enemy, no matter their strength or number! Those are the skills a Templar must have.
+I come from a long line of Templars. My ancestor's wisdom and experience are my best weapon.
+Always strive to be a trustworthy person.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

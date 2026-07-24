@@ -1,0 +1,8 @@
+UserID = 0000090, UserName = Cannabis [STA:15, INT:3147, DEX:15, STR:15] stats  stat points, login returned
+UserID = 0000090, UserName = Cannabis [STA:15, INT:3147, DEX:15, STR:15] stats  stat points, login returned
+UserID = 0000090, UserName = Cannabis [STA:15, INT:3147, DEX:15, STR:15] stats  stat points, login returned
+UserID = 0000090, UserName = Cannabis [STA:15, INT:3147, DEX:15, STR:15] stats  stat points, login returned
+UserID = 0000090, UserName = Cannabis [STA:15, INT:3147, DEX:15, STR:15] stats  stat points, login returned
+UserID = 0000090, UserName = Cannabis [STA:15, INT:3147, DEX:15, STR:15] stats  stat points, login returned
+UserID = 0000090, UserName = Cannabis [STA:15, INT:3147, DEX:15, STR:15] stats  stat points, login returned
+UserID = 0000090, UserName = Cannabis [STA:15, INT:3147, DEX:15, STR:15] stats  stat points, login returned

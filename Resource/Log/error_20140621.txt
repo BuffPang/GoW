@@ -1,0 +1,36 @@
+2014/ 6/21   11:53:56   ::LoadTextureFromRes : Model\Texture\part_malehead.tga not found
+
+2014/ 6/21   11:53:56   Model\Texture\part_malehead.tga texture bitmap
+
+2014/ 6/21   11:55:06   ::LoadTextureFromRes : Model\Texture\part_malehead.tga not found
+
+2014/ 6/21   11:55:06   Model\Texture\part_malehead.tga texture bitmap
+
+2014/ 6/21   11:56:31   ::LoadTextureFromRes : Model\Texture\part_malehead.tga not found
+
+2014/ 6/21   11:56:31   Model\Texture\part_malehead.tga texture bitmap
+
+2014/ 6/21   11:58:04   ::LoadTextureFromRes : Model\Texture\part_malehead.tga not found
+
+2014/ 6/21   11:58:04   Model\Texture\part_malehead.tga texture bitmap
+
+2014/ 6/21   11:59:22   ::LoadTextureFromRes : Model\Texture\part_malehead.tga not found
+
+2014/ 6/21   11:59:22   Model\Texture\part_malehead.tga texture bitmap
+
+2014/ 6/21   12:00:52   ::LoadTextureFromRes : Model\Texture\part_malehead.tga not found
+
+2014/ 6/21   12:00:52   Model\Texture\part_malehead.tga texture bitmap
+
+2014/ 6/21   12:02:26   ::LoadTextureFromRes : Model\Texture\part_malehead.tga not found
+
+2014/ 6/21   12:02:26   Model\Texture\part_malehead.tga texture bitmap
+
+2014/ 6/21   12:04:01   ::LoadTextureFromRes : Model\Texture\part_malehead.tga not found
+
+2014/ 6/21   12:04:01   Model\Texture\part_malehead.tga texture bitmap
+
+2014/ 6/21   12:05:24   ::LoadTextureFromRes : Model\Texture\part_malehead.tga not found
+
+2014/ 6/21   12:05:24   Model\Texture\part_malehead.tga texture bitmap
+

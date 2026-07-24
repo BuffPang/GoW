@@ -1,0 +1,176 @@
+Level
+{
+	0		// 1
+	11 		// 2
+	14 		// 3
+	15	  	// 4
+	16  		// 5
+	18  	// 6
+	19  	// 7
+	23  	// 8
+	24  	// 9
+	25  	// 10
+	26  	// 11
+	27  	// 12
+	28  	// 13
+	34	 	// 14
+	35 	// 15
+	36 	// 16
+	37	 	// 17
+	48 	// 18
+	49	 	// 19
+	77	 	// 20
+	95	 	// 21
+	3960	 	// 22
+	4140	 	// 23
+	4320	 	// 24
+	4500	 	// 25
+	4680	 	// 26
+	4860	 	// 27
+	5040	 	// 28
+	5220	 	// 29
+	5400	 	// 30
+	5580	 	// 31
+	5760		// 32
+	5940		// 33
+	6120		// 34
+	6300		// 35
+	6480		// 36
+	6660		// 37
+	6840		// 38
+	7020		// 39
+	7200		// 40
+	7380		// 41
+	7560		// 42
+	7740		// 43
+	7920		// 44
+	8100		// 45
+	8280		// 46
+	8460		// 47
+	8640		// 48
+	8820		// 49
+	9000		// 50
+	10000		// 51
+}
+
+// SEX_MALE: 0, SEX_FEMALE: 1, SEX_SEXLESS: 2
+Item
+{
+	2	// 레벨
+	{	// 종류			속성(2면 귀속)	기간(분)	개수
+		II_CHR_MAG_TRI_HEARTBOMB	SEX_SEXLESS	2	0	10
+	}
+
+	3
+	{
+		II_SYS_SYS_EVE_WINGS	SEX_SEXLESS	2	0	10
+	}
+
+	4
+	{
+		II_SYS_SYS_EVE_BXFIRECRACKER	SEX_SEXLESS	2	0	5
+	}
+
+	5
+	{
+		II_GEN_FOO_PIL_SINBI	SEX_SEXLESS	2	0	3
+	}
+
+	6
+	{
+		II_GEN_FOO_PIL_SINBI	SEX_SEXLESS	2	0	3
+	}
+
+	7
+	{
+		II_GEN_FOO_COO_MEDICINE01	SEX_SEXLESS	2	0	50
+	}
+
+	8
+	{
+		II_GEN_FOO_PIL_SINBI		SEX_SEXLESS	2	0	50
+	}
+
+	9
+	{
+		II_SYS_SYS_EVE_CORN01		SEX_SEXLESS	2	0	50
+	}
+
+	10
+	{
+		II_SYS_SYS_EVE_CHOCOLATE02	SEX_SEXLESS	2	0	50
+	}
+
+	11
+	{
+		II_SYS_SYS_EVE_BALLOON		SEX_SEXLESS	2	0	5
+	}
+
+	12
+	{
+		II_SYS_SYS_EVE_BALLOON		SEX_SEXLESS	2	0	1
+	}
+
+	13
+	{
+		II_SYS_SYS_EVE_BALLOON01	SEX_SEXLESS	2	0	1
+	}
+
+	14
+	{
+		II_SYS_SYS_EVE_BALLOON02	SEX_SEXLESS	2	0	1
+	}
+
+	15
+	{
+		II_SYS_SYS_SCR_HAIRCHANGE	SEX_SEXLESS	2	0	1
+	}
+
+	16
+	{
+		II_SYS_SYS_SCR_FACEOFFFREE	SEX_SEXLESS	2	0	1
+	}
+
+	17
+	{
+		II_PET_LUIA1			SEX_SEXLESS	2	10080	1
+	}
+
+	18
+	{
+		II_PET_DRAGON1			SEX_SEXLESS	2	10080	1
+	}
+
+	19
+	{
+		II_RID_RID_BOR_RIDINGCLOUD02	SEX_SEXLESS	2	10080	1
+	}
+
+	20
+	{
+		II_RID_RID_STI_BIKE7		SEX_SEXLESS	2	10080	1
+	}
+
+	21
+	{
+		II_SYS_SYS_SCR_BXMWED01_1	SEX_MALE	2	20160	1
+		II_SYS_SYS_SCR_BXFWED01_1	SEX_FEMALE	2	20160	1
+	}
+}
+
+SkillKind
+{
+	II_COUPLE_BUFF_POWER_01	// 0
+	II_COUPLE_BUFF_BLESS_01	// 1
+	II_COUPLE_BUFF_MIRACLE_01	// 2
+}
+
+SkillLevel
+{
+// 	커플 레벨	0	1	2	(SkillKind Index0 의 스킬레벨,SkillKind Index1 의 스킬레벨,SkillKind Index2 의 스킬레벨)
+	1	0	0	0
+	6	1	0	0
+	11	2	1	0
+	16	3	1	0
+	21	4	2	1
+}

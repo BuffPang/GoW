@@ -1,0 +1,10 @@
+2014/ 7/ 4   22:29:09   line(0) 파일 에서 "Wooden Sword" 스트링이 따옴표로 끝나지 않음.
+
+2014/ 7/ 4   22:30:32   CMailBox::Clear
+
+2014/ 7/ 4   22:30:32   OnMailBoxReq : Fail Delete Wurst_MailData.Temp 
+
+2014/ 7/ 4   22:30:57   CMailBox::Clear
+
+2014/ 7/ 4   22:30:57   CMailBox::~CMailBox
+

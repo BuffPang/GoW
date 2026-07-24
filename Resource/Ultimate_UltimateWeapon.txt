@@ -1,0 +1,43 @@
+// Juwel einfüge Chance
+SET_GEM		1000000  // 100%
+
+// Juwel entfernungs Chance
+REMOVE_GEM	1000000 // 100%
+
+// General zu Green Chance
+GENERAL2UNIQUE	1000000 //10%
+
+// Green zu Ultimate Chance
+UNIQUE2ULTIMATE 1000000 //10%
+
+// Juwelen beim Zerlegen
+MAKE_GEM
+{
+	//	General Rate	Anzahl  	Green Rate	Anzahl
+	0	1000000		1		1000000		1
+	1	1000000		1		1000000		1
+	2	1000000		1		1000000		1
+	3	1000000		1		1000000		1
+	4	1000000		1		1000000		1
+	5	1000000		1		1000000		2
+	6	1000000		2		1000000		4
+	7	1000000		3		1000000		6
+	8	1000000		5		1000000		10
+	9	1000000		10		1000000		20
+	10	1000000		20		1000000		40
+}
+
+// Ultimate Upgrade Chance
+ULTIMATE_ENCHANT
+{
+	1	1000000
+	2	1000000
+	3	1000000
+	4	1000000
+	5	1000000
+	6	1000000
+	7	1000000
+	8	1000000
+	9	1000000
+	10	1000000
+}

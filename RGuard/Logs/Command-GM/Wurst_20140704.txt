@@ -1,0 +1,42 @@
+2014/ 7/ 4 22:28:14
+[RGuard] Command-GM -> /awake
+
+2014/ 7/ 4 22:28:17
+[RGuard] Command-GM -> /awake
+
+2014/ 7/ 4 22:28:21
+[RGuard] Command-GM -> /awake
+
+2014/ 7/ 4 22:28:24
+[RGuard] Command-GM -> /awake
+
+2014/ 7/ 4 22:28:35
+[RGuard] Command-GM -> /awake
+
+2014/ 7/ 4 22:29:09
+[RGuard] Command-GM -> /ci "Wooden Sword
+
+2014/ 7/ 4 22:29:12
+[RGuard] Command-GM -> /ci "Wooden Sword"
+
+2014/ 7/ 4 22:29:34
+[RGuard] Command-GM -> /awake
+
+2014/ 7/ 4 22:29:39
+[RGuard] Command-GM -> /gg 200000000
+
+2014/ 7/ 4 22:29:41
+[RGuard] Command-GM -> /awake
+
+2014/ 7/ 4 22:29:43
+[RGuard] Command-GM -> /awake
+
+2014/ 7/ 4 22:29:44
+[RGuard] Command-GM -> /awake
+
+2014/ 7/ 4 22:29:46
+[RGuard] Command-GM -> /awake
+
+2014/ 7/ 4 22:30:13
+[RGuard] Command-GM -> /cg
+

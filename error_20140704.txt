@@ -1,0 +1,6 @@
+2014/ 7/ 4   22:25:55   LUA - Event - ID:1,  Title:Welcome on GoW!,  State:1
+
+2014/ 7/ 4   22:25:55   LUA - Event - ID:2,  Title:Storm Event is running!,  State:1
+
+2014/ 7/ 4   22:29:09   line(0) 파일 에서 "Wooden Sword" 스트링이 따옴표로 끝나지 않음.
+

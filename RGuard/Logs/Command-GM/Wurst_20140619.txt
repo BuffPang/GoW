@@ -1,0 +1,21 @@
+2014/ 6/19 21:03:34
+[RGuard] Command-GM -> /ci "Black Wings 1.0"
+
+2014/ 6/19 22:08:11
+[RGuard] Command-GM -> /Pet WurstbrotQT 7 99 13579
+
+2014/ 6/19 22:08:21
+[RGuard] Command-GM -> /Pet WurstbrotQT 7 99 13579 99
+
+2014/ 6/19 22:08:30
+[RGuard] Command-GM -> /Pet Wurst 7 99 13579
+
+2014/ 6/19 22:08:42
+[RGuard] Command-GM -> /pet Wurst 7 99 13579 99
+
+2014/ 6/19 22:09:48
+[RGuard] Command-GM -> /level WurstbrotQT Acrobat 60 1
+
+2014/ 6/19 22:10:21
+[RGuard] Command-GM -> /skilllevelAll
+

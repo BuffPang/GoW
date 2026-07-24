@@ -1,0 +1,30 @@
+// start time (6x per day)
+Time 07 15
+Time 19 30
+
+// Vorbereitungszeitraum (in der Map)
+WaitTime 1
+
+// FightTime 
+FightTime 19
+
+// Player-Respawn in FightZone
+RespawnTime 10
+
+// Max. Spielerlevel
+MaxPlayerLevel 150
+
+// Min. Spielerlevel
+MinPlayerLevel 121
+
+// Belohnung (Item ID)
+ItemID II_CHIP_LIGHT
+
+// Anzahl der Belohnung ( Leader werden +3, Leader töten +2 )
+ItemNum 3
+
+// Min. Teilnehmer
+MIN_PLAYERS 8
+
+// Max. Teilnehmer
+MAX_PLAYERS 100

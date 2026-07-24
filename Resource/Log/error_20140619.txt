@@ -1,0 +1,18 @@
+2014/ 6/19   21:30:35   Could not reset the Direct3D device.
+
+This sample will now exit.
+
+2014/ 6/19   22:05:24   Could not reset the Direct3D device.
+
+This sample will now exit.
+
+2014/ 6/19   22:05:24   Mvr_PetEgg.o3d 디바이스실패 88760869
+
+2014/ 6/19   22:05:24   2 mvr_petegg.o3d Object3D 버텍스 버퍼 생성 실패(D3DERR_INVALIDCALL) : m_nMaxVB=114, nVertexSize=44, dwFVF=4378, dwUsage=8, pool=1 002189c0
+
+2014/ 6/19   22:05:24   mvr_petegg.o3d CObject3D 디바이스실패 88760869
+
+2014/ 6/19   23:41:54   Could not reset the Direct3D device.
+
+This sample will now exit.
+

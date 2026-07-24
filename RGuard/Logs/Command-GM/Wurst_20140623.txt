@@ -1,0 +1,9 @@
+2014/ 6/23 19:53:09
+[RGuard] Command-GM -> /teleport 1 6834.510254 3224.967041
+
+2014/ 6/23 20:11:50
+[RGuard] Command-GM -> /level WurstbrotQT Billposter 128 2
+
+2014/ 6/23 20:12:18
+[RGuard] Command-GM -> /skilllevelAll
+

@@ -1,0 +1,10 @@
+2014/ 6/17   19:28:08   SendJoinWarPlayer Packet executed
+
+2014/ 6/17   19:28:17   SendJoinWarPlayer Packet executed
+
+2014/ 6/17   19:28:22   SendJoinWarPlayer executed
+
+2014/ 6/17   19:28:22   SendJoinWarPlayer Packet executed
+
+2014/ 6/17   19:28:22   SendJoinWarPlayer loop out
+
